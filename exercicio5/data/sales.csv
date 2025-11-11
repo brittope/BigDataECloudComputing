@@ -1,0 +1,501 @@
+transaction_id,product_id,product_name,category,quantity,price,seller_id,region,timestamp
+T001,P010,Webcam Logitech,Eletrônicos,4,350.0,S002,Sul,2025-01-04 14:52:00
+T002,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S036,Sudeste,2025-01-08 14:41:00
+T003,P002,Mouse Logitech,Eletrônicos,4,150.0,S039,Centro-Oeste,2025-01-21 10:26:00
+T004,P004,Teclado Mecânico,Eletrônicos,2,450.0,S030,Sul,2025-01-30 15:27:00
+T005,P010,Webcam Logitech,Eletrônicos,2,350.0,S008,Norte,2025-01-28 13:56:00
+T006,P003,Cadeira Gamer,Móveis,2,1200.0,S031,Nordeste,2025-01-08 08:48:00
+T007,P002,Mouse Logitech,Eletrônicos,2,150.0,S027,Norte,2025-01-06 09:45:00
+T008,P006,Mesa de Escritório,Móveis,1,800.0,S041,Sul,2025-01-10 15:07:00
+T009,P002,Mouse Logitech,Eletrônicos,5,150.0,S045,Nordeste,2025-01-29 17:51:00
+T010,P004,Teclado Mecânico,Eletrônicos,5,450.0,S028,Nordeste,2025-01-22 10:14:00
+T011,P010,Webcam Logitech,Eletrônicos,1,350.0,S022,Norte,2025-01-01 09:26:00
+T012,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S014,Centro-Oeste,2025-01-31 12:44:00
+T013,P002,Mouse Logitech,Eletrônicos,5,150.0,S018,Nordeste,2025-01-03 15:01:00
+T014,P008,Headset HyperX,Eletrônicos,1,600.0,S015,Sul,2025-01-25 10:07:00
+T015,P001,Notebook Dell,Eletrônicos,3,3500.0,S039,Centro-Oeste,2025-01-25 18:32:00
+T016,P002,Mouse Logitech,Eletrônicos,2,150.0,S048,Centro-Oeste,2025-01-28 08:24:00
+T017,P005,Monitor Samsung,Eletrônicos,2,1200.0,S027,Nordeste,2025-01-25 09:13:00
+T018,P009,Sofá 3 Lugares,Móveis,4,3000.0,S012,Sul,2025-01-12 16:53:00
+T019,P005,Monitor Samsung,Eletrônicos,5,1200.0,S010,Norte,2025-01-23 14:26:00
+T020,P008,Headset HyperX,Eletrônicos,1,600.0,S015,Sudeste,2025-01-10 16:32:00
+T021,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S028,Sul,2025-01-31 09:44:00
+T022,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S044,Sudeste,2025-01-03 08:40:00
+T023,P006,Mesa de Escritório,Móveis,1,800.0,S018,Norte,2025-01-27 15:23:00
+T024,P003,Cadeira Gamer,Móveis,5,1200.0,S006,Sul,2025-01-23 18:20:00
+T025,P010,Webcam Logitech,Eletrônicos,5,350.0,S035,Sudeste,2025-01-14 18:45:00
+T026,P002,Mouse Logitech,Eletrônicos,3,150.0,S014,Sul,2025-01-27 08:23:00
+T027,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S039,Nordeste,2025-01-31 12:07:00
+T028,P009,Sofá 3 Lugares,Móveis,2,3000.0,S007,Norte,2025-01-29 16:06:00
+T029,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S016,Sudeste,2025-01-21 16:55:00
+T030,P004,Teclado Mecânico,Eletrônicos,3,450.0,S010,Sul,2025-01-25 09:00:00
+T031,P002,Mouse Logitech,Eletrônicos,4,150.0,S036,Norte,2025-01-26 16:54:00
+T032,P010,Webcam Logitech,Eletrônicos,5,350.0,S015,Centro-Oeste,2025-01-02 17:26:00
+T033,P005,Monitor Samsung,Eletrônicos,3,1200.0,S037,Centro-Oeste,2025-01-08 10:03:00
+T034,P002,Mouse Logitech,Eletrônicos,3,150.0,S027,Sudeste,2025-01-05 08:47:00
+T035,P006,Mesa de Escritório,Móveis,4,800.0,S009,Centro-Oeste,2025-01-19 16:19:00
+T036,P006,Mesa de Escritório,Móveis,5,800.0,S020,Centro-Oeste,2025-01-13 11:43:00
+T037,P010,Webcam Logitech,Eletrônicos,5,350.0,S041,Sudeste,2025-01-20 17:10:00
+T038,P001,Notebook Dell,Eletrônicos,1,3500.0,S032,Sudeste,2025-01-01 17:08:00
+T039,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S034,Norte,2025-01-04 10:48:00
+T040,P005,Monitor Samsung,Eletrônicos,4,1200.0,S024,Sudeste,2025-01-16 09:28:00
+T041,P003,Cadeira Gamer,Móveis,3,1200.0,S023,Sudeste,2025-01-22 15:45:00
+T042,P005,Monitor Samsung,Eletrônicos,2,1200.0,S032,Nordeste,2025-01-07 16:39:00
+T043,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S008,Sudeste,2025-01-03 11:31:00
+T044,P006,Mesa de Escritório,Móveis,2,800.0,S002,Nordeste,2025-01-26 17:51:00
+T045,P004,Teclado Mecânico,Eletrônicos,1,450.0,S007,Sul,2025-01-01 17:16:00
+T046,P010,Webcam Logitech,Eletrônicos,4,350.0,S001,Sudeste,2025-01-20 17:22:00
+T047,P001,Notebook Dell,Eletrônicos,1,3500.0,S035,Nordeste,2025-01-20 14:17:00
+T048,P005,Monitor Samsung,Eletrônicos,4,1200.0,S005,Centro-Oeste,2025-01-31 15:04:00
+T049,P006,Mesa de Escritório,Móveis,5,800.0,S029,Sul,2025-01-05 16:35:00
+T050,P010,Webcam Logitech,Eletrônicos,2,350.0,S015,Nordeste,2025-01-03 12:18:00
+T051,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S005,Norte,2025-01-24 10:03:00
+T052,P002,Mouse Logitech,Eletrônicos,1,150.0,S048,Centro-Oeste,2025-01-12 14:22:00
+T053,P006,Mesa de Escritório,Móveis,2,800.0,S011,Norte,2025-01-28 11:11:00
+T054,P001,Notebook Dell,Eletrônicos,1,3500.0,S012,Sul,2025-01-04 14:56:00
+T055,P002,Mouse Logitech,Eletrônicos,1,150.0,S020,Sudeste,2025-01-18 11:30:00
+T056,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S019,Sul,2025-01-06 15:20:00
+T057,P003,Cadeira Gamer,Móveis,1,1200.0,S037,Norte,2025-01-08 17:57:00
+T058,P009,Sofá 3 Lugares,Móveis,1,3000.0,S049,Sul,2025-01-16 12:38:00
+T059,P005,Monitor Samsung,Eletrônicos,5,1200.0,S022,Centro-Oeste,2025-01-15 11:33:00
+T060,P001,Notebook Dell,Eletrônicos,1,3500.0,S019,Sul,2025-01-12 12:05:00
+T061,P009,Sofá 3 Lugares,Móveis,1,3000.0,S012,Centro-Oeste,2025-01-13 17:16:00
+T062,P004,Teclado Mecânico,Eletrônicos,4,450.0,S047,Sul,2025-01-15 13:19:00
+T063,P010,Webcam Logitech,Eletrônicos,5,350.0,S021,Sudeste,2025-01-26 08:20:00
+T064,P006,Mesa de Escritório,Móveis,4,800.0,S014,Sudeste,2025-01-28 09:31:00
+T065,P002,Mouse Logitech,Eletrônicos,2,150.0,S042,Norte,2025-01-31 15:26:00
+T066,P003,Cadeira Gamer,Móveis,2,1200.0,S050,Nordeste,2025-01-27 18:08:00
+T067,P005,Monitor Samsung,Eletrônicos,3,1200.0,S043,Nordeste,2025-01-08 11:17:00
+T068,P001,Notebook Dell,Eletrônicos,4,3500.0,S016,Nordeste,2025-01-08 10:20:00
+T069,P002,Mouse Logitech,Eletrônicos,2,150.0,S042,Nordeste,2025-01-07 14:36:00
+T070,P009,Sofá 3 Lugares,Móveis,3,3000.0,S004,Sul,2025-01-26 15:16:00
+T071,P003,Cadeira Gamer,Móveis,1,1200.0,S009,Nordeste,2025-01-19 14:31:00
+T072,P008,Headset HyperX,Eletrônicos,4,600.0,S045,Sudeste,2025-01-28 08:16:00
+T073,P009,Sofá 3 Lugares,Móveis,3,3000.0,S002,Norte,2025-01-22 14:02:00
+T074,P002,Mouse Logitech,Eletrônicos,2,150.0,S041,Sul,2025-01-28 13:18:00
+T075,P001,Notebook Dell,Eletrônicos,4,3500.0,S005,Sul,2025-01-30 10:47:00
+T076,P005,Monitor Samsung,Eletrônicos,2,1200.0,S045,Nordeste,2025-01-18 14:42:00
+T077,P006,Mesa de Escritório,Móveis,3,800.0,S049,Centro-Oeste,2025-01-01 15:27:00
+T078,P010,Webcam Logitech,Eletrônicos,5,350.0,S007,Norte,2025-01-19 16:48:00
+T079,P003,Cadeira Gamer,Móveis,5,1200.0,S038,Sudeste,2025-01-12 18:19:00
+T080,P001,Notebook Dell,Eletrônicos,5,3500.0,S004,Norte,2025-01-28 12:06:00
+T081,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S017,Centro-Oeste,2025-01-30 08:37:00
+T082,P002,Mouse Logitech,Eletrônicos,4,150.0,S011,Sul,2025-01-28 18:01:00
+T083,P009,Sofá 3 Lugares,Móveis,1,3000.0,S044,Centro-Oeste,2025-01-30 09:30:00
+T084,P006,Mesa de Escritório,Móveis,1,800.0,S008,Sul,2025-01-24 12:42:00
+T085,P010,Webcam Logitech,Eletrônicos,5,350.0,S010,Sudeste,2025-01-12 16:16:00
+T086,P006,Mesa de Escritório,Móveis,4,800.0,S015,Centro-Oeste,2025-01-29 09:04:00
+T087,P003,Cadeira Gamer,Móveis,3,1200.0,S028,Centro-Oeste,2025-01-04 18:03:00
+T088,P006,Mesa de Escritório,Móveis,5,800.0,S024,Centro-Oeste,2025-01-28 14:32:00
+T089,P001,Notebook Dell,Eletrônicos,2,3500.0,S023,Sul,2025-01-06 08:40:00
+T090,P008,Headset HyperX,Eletrônicos,3,600.0,S050,Norte,2025-01-19 08:02:00
+T091,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S008,Norte,2025-01-07 13:47:00
+T092,P004,Teclado Mecânico,Eletrônicos,2,450.0,S048,Norte,2025-01-21 18:19:00
+T093,P002,Mouse Logitech,Eletrônicos,1,150.0,S006,Sudeste,2025-01-29 14:38:00
+T094,P002,Mouse Logitech,Eletrônicos,3,150.0,S025,Centro-Oeste,2025-01-15 12:47:00
+T095,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S049,Nordeste,2025-01-29 11:31:00
+T096,P008,Headset HyperX,Eletrônicos,2,600.0,S024,Sudeste,2025-01-19 17:47:00
+T097,P001,Notebook Dell,Eletrônicos,4,3500.0,S029,Centro-Oeste,2025-01-14 08:24:00
+T098,P006,Mesa de Escritório,Móveis,3,800.0,S006,Nordeste,2025-01-30 16:37:00
+T099,P010,Webcam Logitech,Eletrônicos,4,350.0,S031,Sul,2025-01-09 15:39:00
+T100,P003,Cadeira Gamer,Móveis,2,1200.0,S044,Centro-Oeste,2025-01-17 14:49:00
+T101,P006,Mesa de Escritório,Móveis,5,800.0,S027,Centro-Oeste,2025-01-27 08:26:00
+T102,P002,Mouse Logitech,Eletrônicos,4,150.0,S032,Centro-Oeste,2025-01-29 13:08:00
+T103,P004,Teclado Mecânico,Eletrônicos,2,450.0,S045,Nordeste,2025-01-17 11:34:00
+T104,P001,Notebook Dell,Eletrônicos,1,3500.0,S037,Centro-Oeste,2025-01-17 16:37:00
+T105,P002,Mouse Logitech,Eletrônicos,5,150.0,S002,Sul,2025-01-30 12:41:00
+T106,P006,Mesa de Escritório,Móveis,2,800.0,S004,Sudeste,2025-01-26 08:28:00
+T107,P004,Teclado Mecânico,Eletrônicos,2,450.0,S020,Centro-Oeste,2025-01-06 11:08:00
+T108,P004,Teclado Mecânico,Eletrônicos,5,450.0,S002,Sul,2025-01-22 14:41:00
+T109,P003,Cadeira Gamer,Móveis,3,1200.0,S008,Sul,2025-01-26 08:49:00
+T110,P002,Mouse Logitech,Eletrônicos,2,150.0,S026,Norte,2025-01-31 10:37:00
+T111,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S045,Nordeste,2025-01-19 08:11:00
+T112,P010,Webcam Logitech,Eletrônicos,5,350.0,S040,Sul,2025-01-14 17:37:00
+T113,P008,Headset HyperX,Eletrônicos,3,600.0,S025,Centro-Oeste,2025-01-02 18:59:00
+T114,P006,Mesa de Escritório,Móveis,3,800.0,S006,Sudeste,2025-01-22 08:04:00
+T115,P001,Notebook Dell,Eletrônicos,1,3500.0,S021,Nordeste,2025-01-22 12:03:00
+T116,P003,Cadeira Gamer,Móveis,4,1200.0,S008,Norte,2025-01-07 13:58:00
+T117,P010,Webcam Logitech,Eletrônicos,5,350.0,S010,Centro-Oeste,2025-01-01 12:43:00
+T118,P010,Webcam Logitech,Eletrônicos,2,350.0,S023,Centro-Oeste,2025-01-10 12:19:00
+T119,P008,Headset HyperX,Eletrônicos,1,600.0,S035,Sul,2025-01-31 15:16:00
+T120,P005,Monitor Samsung,Eletrônicos,3,1200.0,S041,Sul,2025-01-19 11:17:00
+T121,P008,Headset HyperX,Eletrônicos,1,600.0,S030,Sudeste,2025-01-29 08:20:00
+T122,P007,Smartphone Xiaomi,Eletrônicos,1,2500.0,S038,Centro-Oeste,2025-01-21 14:19:00
+T123,P006,Mesa de Escritório,Móveis,3,800.0,S033,Nordeste,2025-01-03 13:40:00
+T124,P008,Headset HyperX,Eletrônicos,3,600.0,S032,Nordeste,2025-01-30 13:08:00
+T125,P003,Cadeira Gamer,Móveis,1,1200.0,S029,Nordeste,2025-01-30 18:49:00
+T126,P001,Notebook Dell,Eletrônicos,1,3500.0,S027,Nordeste,2025-01-22 08:05:00
+T127,P005,Monitor Samsung,Eletrônicos,2,1200.0,S032,Norte,2025-01-13 09:16:00
+T128,P004,Teclado Mecânico,Eletrônicos,5,450.0,S050,Sul,2025-01-17 11:33:00
+T129,P004,Teclado Mecânico,Eletrônicos,4,450.0,S050,Centro-Oeste,2025-01-10 11:08:00
+T130,P009,Sofá 3 Lugares,Móveis,2,3000.0,S037,Centro-Oeste,2025-01-26 15:07:00
+T131,P009,Sofá 3 Lugares,Móveis,1,3000.0,S013,Sul,2025-01-07 17:08:00
+T132,P006,Mesa de Escritório,Móveis,5,800.0,S026,Centro-Oeste,2025-01-14 11:36:00
+T133,P005,Monitor Samsung,Eletrônicos,2,1200.0,S041,Sudeste,2025-01-10 08:01:00
+T134,P008,Headset HyperX,Eletrônicos,4,600.0,S039,Norte,2025-01-15 16:34:00
+T135,P003,Cadeira Gamer,Móveis,3,1200.0,S029,Norte,2025-01-08 08:50:00
+T136,P006,Mesa de Escritório,Móveis,3,800.0,S003,Centro-Oeste,2025-01-03 17:00:00
+T137,P003,Cadeira Gamer,Móveis,4,1200.0,S027,Norte,2025-01-12 13:04:00
+T138,P001,Notebook Dell,Eletrônicos,1,3500.0,S043,Centro-Oeste,2025-01-22 09:46:00
+T139,P005,Monitor Samsung,Eletrônicos,3,1200.0,S022,Norte,2025-01-10 09:01:00
+T140,P006,Mesa de Escritório,Móveis,1,800.0,S023,Norte,2025-01-18 11:15:00
+T141,P003,Cadeira Gamer,Móveis,4,1200.0,S032,Centro-Oeste,2025-01-14 08:52:00
+T142,P003,Cadeira Gamer,Móveis,5,1200.0,S029,Sudeste,2025-01-31 15:51:00
+T143,P001,Notebook Dell,Eletrônicos,4,3500.0,S010,Norte,2025-01-30 16:49:00
+T144,P005,Monitor Samsung,Eletrônicos,4,1200.0,S032,Nordeste,2025-01-10 15:25:00
+T145,P006,Mesa de Escritório,Móveis,5,800.0,S028,Centro-Oeste,2025-01-30 11:57:00
+T146,P005,Monitor Samsung,Eletrônicos,3,1200.0,S026,Sudeste,2025-01-13 18:53:00
+T147,P009,Sofá 3 Lugares,Móveis,3,3000.0,S028,Sudeste,2025-01-18 10:05:00
+T148,P003,Cadeira Gamer,Móveis,1,1200.0,S022,Nordeste,2025-01-12 16:21:00
+T149,P010,Webcam Logitech,Eletrônicos,1,350.0,S028,Centro-Oeste,2025-01-04 15:45:00
+T150,P001,Notebook Dell,Eletrônicos,2,3500.0,S037,Norte,2025-01-31 10:42:00
+T151,P003,Cadeira Gamer,Móveis,2,1200.0,S038,Nordeste,2025-01-14 10:29:00
+T152,P004,Teclado Mecânico,Eletrônicos,5,450.0,S022,Centro-Oeste,2025-01-08 17:12:00
+T153,P001,Notebook Dell,Eletrônicos,1,3500.0,S027,Centro-Oeste,2025-01-18 11:31:00
+T154,P005,Monitor Samsung,Eletrônicos,4,1200.0,S023,Nordeste,2025-01-26 10:23:00
+T155,P006,Mesa de Escritório,Móveis,4,800.0,S014,Nordeste,2025-01-07 09:14:00
+T156,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S027,Centro-Oeste,2025-01-17 14:52:00
+T157,P003,Cadeira Gamer,Móveis,3,1200.0,S016,Sul,2025-01-07 09:16:00
+T158,P006,Mesa de Escritório,Móveis,1,800.0,S016,Centro-Oeste,2025-01-31 08:16:00
+T159,P006,Mesa de Escritório,Móveis,2,800.0,S043,Nordeste,2025-01-15 09:39:00
+T160,P005,Monitor Samsung,Eletrônicos,3,1200.0,S041,Sudeste,2025-01-29 15:15:00
+T161,P002,Mouse Logitech,Eletrônicos,5,150.0,S032,Sudeste,2025-01-04 12:36:00
+T162,P002,Mouse Logitech,Eletrônicos,4,150.0,S001,Centro-Oeste,2025-01-09 15:22:00
+T163,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S011,Centro-Oeste,2025-01-03 11:00:00
+T164,P001,Notebook Dell,Eletrônicos,2,3500.0,S039,Sudeste,2025-01-14 09:13:00
+T165,P004,Teclado Mecânico,Eletrônicos,1,450.0,S020,Sudeste,2025-01-24 16:41:00
+T166,P004,Teclado Mecânico,Eletrônicos,3,450.0,S043,Nordeste,2025-01-17 15:04:00
+T167,P004,Teclado Mecânico,Eletrônicos,2,450.0,S002,Norte,2025-01-09 17:36:00
+T168,P004,Teclado Mecânico,Eletrônicos,2,450.0,S015,Centro-Oeste,2025-01-03 13:37:00
+T169,P009,Sofá 3 Lugares,Móveis,1,3000.0,S020,Sudeste,2025-01-24 13:04:00
+T170,P004,Teclado Mecânico,Eletrônicos,4,450.0,S011,Norte,2025-01-10 09:16:00
+T171,P006,Mesa de Escritório,Móveis,3,800.0,S040,Nordeste,2025-01-15 16:55:00
+T172,P006,Mesa de Escritório,Móveis,3,800.0,S015,Nordeste,2025-01-20 15:07:00
+T173,P009,Sofá 3 Lugares,Móveis,2,3000.0,S003,Centro-Oeste,2025-01-09 18:33:00
+T174,P006,Mesa de Escritório,Móveis,3,800.0,S012,Sudeste,2025-01-21 14:03:00
+T175,P005,Monitor Samsung,Eletrônicos,2,1200.0,S013,Norte,2025-01-25 15:15:00
+T176,P010,Webcam Logitech,Eletrônicos,5,350.0,S013,Centro-Oeste,2025-01-29 13:31:00
+T177,P001,Notebook Dell,Eletrônicos,3,3500.0,S015,Norte,2025-01-30 17:04:00
+T178,P008,Headset HyperX,Eletrônicos,1,600.0,S008,Norte,2025-01-11 11:12:00
+T179,P004,Teclado Mecânico,Eletrônicos,1,450.0,S037,Sudeste,2025-01-21 11:54:00
+T180,P009,Sofá 3 Lugares,Móveis,1,3000.0,S018,Centro-Oeste,2025-01-29 11:53:00
+T181,P010,Webcam Logitech,Eletrônicos,5,350.0,S016,Norte,2025-01-13 13:05:00
+T182,P003,Cadeira Gamer,Móveis,2,1200.0,S049,Sul,2025-01-12 08:21:00
+T183,P008,Headset HyperX,Eletrônicos,4,600.0,S011,Centro-Oeste,2025-01-22 13:21:00
+T184,P003,Cadeira Gamer,Móveis,3,1200.0,S044,Centro-Oeste,2025-01-31 16:23:00
+T185,P005,Monitor Samsung,Eletrônicos,1,1200.0,S043,Sul,2025-01-17 11:07:00
+T186,P001,Notebook Dell,Eletrônicos,3,3500.0,S024,Sudeste,2025-01-23 15:59:00
+T187,P004,Teclado Mecânico,Eletrônicos,2,450.0,S017,Norte,2025-01-26 17:20:00
+T188,P005,Monitor Samsung,Eletrônicos,1,1200.0,S022,Centro-Oeste,2025-01-19 10:56:00
+T189,P007,Smartphone Xiaomi,Eletrônicos,1,2500.0,S028,Sul,2025-01-03 10:24:00
+T190,P005,Monitor Samsung,Eletrônicos,4,1200.0,S004,Nordeste,2025-01-06 17:07:00
+T191,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S025,Nordeste,2025-01-01 16:44:00
+T192,P004,Teclado Mecânico,Eletrônicos,1,450.0,S050,Sul,2025-01-02 18:23:00
+T193,P007,Smartphone Xiaomi,Eletrônicos,1,2500.0,S002,Nordeste,2025-01-14 17:25:00
+T194,P001,Notebook Dell,Eletrônicos,1,3500.0,S025,Sul,2025-01-27 15:37:00
+T195,P001,Notebook Dell,Eletrônicos,4,3500.0,S009,Sul,2025-01-02 13:33:00
+T196,P006,Mesa de Escritório,Móveis,1,800.0,S031,Centro-Oeste,2025-01-18 14:58:00
+T197,P002,Mouse Logitech,Eletrônicos,5,150.0,S047,Norte,2025-01-10 14:56:00
+T198,P009,Sofá 3 Lugares,Móveis,3,3000.0,S032,Sudeste,2025-01-11 08:07:00
+T199,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S022,Sul,2025-01-16 15:26:00
+T200,P006,Mesa de Escritório,Móveis,1,800.0,S003,Centro-Oeste,2025-01-14 17:52:00
+T201,P003,Cadeira Gamer,Móveis,3,1200.0,S032,Centro-Oeste,2025-01-23 12:38:00
+T202,P006,Mesa de Escritório,Móveis,5,800.0,S022,Centro-Oeste,2025-01-28 14:13:00
+T203,P002,Mouse Logitech,Eletrônicos,3,150.0,S040,Sul,2025-01-01 14:55:00
+T204,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S018,Nordeste,2025-01-15 11:22:00
+T205,P003,Cadeira Gamer,Móveis,3,1200.0,S019,Sudeste,2025-01-20 08:31:00
+T206,P010,Webcam Logitech,Eletrônicos,3,350.0,S044,Centro-Oeste,2025-01-25 17:02:00
+T207,P001,Notebook Dell,Eletrônicos,2,3500.0,S009,Centro-Oeste,2025-01-28 12:14:00
+T208,P001,Notebook Dell,Eletrônicos,3,3500.0,S034,Centro-Oeste,2025-01-30 09:51:00
+T209,P002,Mouse Logitech,Eletrônicos,2,150.0,S008,Sul,2025-01-02 09:12:00
+T210,P010,Webcam Logitech,Eletrônicos,1,350.0,S039,Sudeste,2025-01-30 09:15:00
+T211,P001,Notebook Dell,Eletrônicos,2,3500.0,S008,Norte,2025-01-06 08:26:00
+T212,P001,Notebook Dell,Eletrônicos,1,3500.0,S017,Centro-Oeste,2025-01-11 10:59:00
+T213,P008,Headset HyperX,Eletrônicos,2,600.0,S015,Centro-Oeste,2025-01-05 12:35:00
+T214,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S020,Sul,2025-01-27 14:42:00
+T215,P004,Teclado Mecânico,Eletrônicos,4,450.0,S030,Centro-Oeste,2025-01-26 17:05:00
+T216,P005,Monitor Samsung,Eletrônicos,3,1200.0,S041,Sul,2025-01-09 17:06:00
+T217,P009,Sofá 3 Lugares,Móveis,3,3000.0,S041,Nordeste,2025-01-03 10:40:00
+T218,P006,Mesa de Escritório,Móveis,3,800.0,S043,Sudeste,2025-01-18 08:31:00
+T219,P010,Webcam Logitech,Eletrônicos,4,350.0,S039,Norte,2025-01-10 15:05:00
+T220,P006,Mesa de Escritório,Móveis,2,800.0,S006,Sudeste,2025-01-08 18:13:00
+T221,P001,Notebook Dell,Eletrônicos,5,3500.0,S003,Centro-Oeste,2025-01-18 17:26:00
+T222,P008,Headset HyperX,Eletrônicos,3,600.0,S037,Nordeste,2025-01-17 17:45:00
+T223,P005,Monitor Samsung,Eletrônicos,4,1200.0,S018,Sudeste,2025-01-16 16:15:00
+T224,P005,Monitor Samsung,Eletrônicos,3,1200.0,S047,Sul,2025-01-17 11:54:00
+T225,P008,Headset HyperX,Eletrônicos,1,600.0,S032,Sudeste,2025-01-16 13:08:00
+T226,P003,Cadeira Gamer,Móveis,4,1200.0,S036,Sudeste,2025-01-29 15:12:00
+T227,P010,Webcam Logitech,Eletrônicos,5,350.0,S028,Sudeste,2025-01-13 11:15:00
+T228,P008,Headset HyperX,Eletrônicos,4,600.0,S017,Norte,2025-01-12 18:27:00
+T229,P008,Headset HyperX,Eletrônicos,3,600.0,S045,Sul,2025-01-05 11:21:00
+T230,P008,Headset HyperX,Eletrônicos,2,600.0,S017,Sul,2025-01-26 08:42:00
+T231,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S026,Nordeste,2025-01-22 09:59:00
+T232,P004,Teclado Mecânico,Eletrônicos,1,450.0,S012,Sul,2025-01-02 11:04:00
+T233,P008,Headset HyperX,Eletrônicos,4,600.0,S035,Sudeste,2025-01-03 12:49:00
+T234,P003,Cadeira Gamer,Móveis,3,1200.0,S033,Sul,2025-01-20 16:05:00
+T235,P001,Notebook Dell,Eletrônicos,1,3500.0,S016,Sudeste,2025-01-26 11:53:00
+T236,P003,Cadeira Gamer,Móveis,3,1200.0,S005,Centro-Oeste,2025-01-05 16:13:00
+T237,P005,Monitor Samsung,Eletrônicos,2,1200.0,S018,Centro-Oeste,2025-01-17 13:00:00
+T238,P010,Webcam Logitech,Eletrônicos,3,350.0,S024,Sul,2025-01-18 13:18:00
+T239,P008,Headset HyperX,Eletrônicos,1,600.0,S043,Sudeste,2025-01-08 12:22:00
+T240,P009,Sofá 3 Lugares,Móveis,1,3000.0,S016,Sudeste,2025-01-20 10:33:00
+T241,P004,Teclado Mecânico,Eletrônicos,2,450.0,S015,Nordeste,2025-01-30 12:03:00
+T242,P008,Headset HyperX,Eletrônicos,5,600.0,S006,Centro-Oeste,2025-01-02 15:29:00
+T243,P002,Mouse Logitech,Eletrônicos,2,150.0,S031,Norte,2025-01-04 09:03:00
+T244,P010,Webcam Logitech,Eletrônicos,4,350.0,S025,Sudeste,2025-01-22 13:49:00
+T245,P009,Sofá 3 Lugares,Móveis,1,3000.0,S012,Nordeste,2025-01-25 10:31:00
+T246,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S042,Centro-Oeste,2025-01-06 08:06:00
+T247,P006,Mesa de Escritório,Móveis,1,800.0,S023,Nordeste,2025-01-10 10:17:00
+T248,P004,Teclado Mecânico,Eletrônicos,4,450.0,S016,Centro-Oeste,2025-01-14 13:37:00
+T249,P002,Mouse Logitech,Eletrônicos,2,150.0,S005,Centro-Oeste,2025-01-06 17:49:00
+T250,P002,Mouse Logitech,Eletrônicos,2,150.0,S004,Sul,2025-01-26 09:31:00
+T251,P008,Headset HyperX,Eletrônicos,2,600.0,S010,Sudeste,2025-01-29 10:36:00
+T252,P001,Notebook Dell,Eletrônicos,3,3500.0,S001,Sudeste,2025-01-11 13:26:00
+T253,P001,Notebook Dell,Eletrônicos,5,3500.0,S006,Norte,2025-01-03 17:15:00
+T254,P008,Headset HyperX,Eletrônicos,3,600.0,S016,Nordeste,2025-01-01 17:26:00
+T255,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S023,Norte,2025-01-15 08:07:00
+T256,P005,Monitor Samsung,Eletrônicos,4,1200.0,S006,Sul,2025-01-21 08:55:00
+T257,P002,Mouse Logitech,Eletrônicos,3,150.0,S041,Sudeste,2025-01-22 11:51:00
+T258,P002,Mouse Logitech,Eletrônicos,3,150.0,S002,Norte,2025-01-21 09:17:00
+T259,P008,Headset HyperX,Eletrônicos,5,600.0,S016,Sudeste,2025-01-12 08:59:00
+T260,P006,Mesa de Escritório,Móveis,4,800.0,S038,Nordeste,2025-01-01 10:22:00
+T261,P006,Mesa de Escritório,Móveis,1,800.0,S037,Norte,2025-01-03 15:07:00
+T262,P008,Headset HyperX,Eletrônicos,2,600.0,S028,Sudeste,2025-01-05 16:20:00
+T263,P003,Cadeira Gamer,Móveis,3,1200.0,S020,Sul,2025-01-11 10:06:00
+T264,P004,Teclado Mecânico,Eletrônicos,3,450.0,S027,Centro-Oeste,2025-01-30 12:32:00
+T265,P004,Teclado Mecânico,Eletrônicos,2,450.0,S046,Centro-Oeste,2025-01-10 14:07:00
+T266,P004,Teclado Mecânico,Eletrônicos,5,450.0,S001,Sul,2025-01-31 08:46:00
+T267,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S017,Centro-Oeste,2025-01-31 10:59:00
+T268,P006,Mesa de Escritório,Móveis,4,800.0,S010,Norte,2025-01-25 10:27:00
+T269,P009,Sofá 3 Lugares,Móveis,3,3000.0,S036,Sudeste,2025-01-31 08:41:00
+T270,P008,Headset HyperX,Eletrônicos,5,600.0,S012,Sudeste,2025-01-19 08:02:00
+T271,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S010,Sul,2025-01-25 15:58:00
+T272,P002,Mouse Logitech,Eletrônicos,3,150.0,S005,Sul,2025-01-06 14:02:00
+T273,P006,Mesa de Escritório,Móveis,5,800.0,S019,Sul,2025-01-25 12:46:00
+T274,P005,Monitor Samsung,Eletrônicos,3,1200.0,S038,Sul,2025-01-26 10:04:00
+T275,P010,Webcam Logitech,Eletrônicos,1,350.0,S037,Norte,2025-01-02 15:26:00
+T276,P007,Smartphone Xiaomi,Eletrônicos,1,2500.0,S009,Centro-Oeste,2025-01-22 14:08:00
+T277,P001,Notebook Dell,Eletrônicos,5,3500.0,S006,Sudeste,2025-01-08 14:30:00
+T278,P008,Headset HyperX,Eletrônicos,3,600.0,S021,Centro-Oeste,2025-01-01 10:48:00
+T279,P010,Webcam Logitech,Eletrônicos,2,350.0,S027,Norte,2025-01-30 09:05:00
+T280,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S047,Sul,2025-01-25 16:03:00
+T281,P006,Mesa de Escritório,Móveis,5,800.0,S012,Norte,2025-01-28 17:28:00
+T282,P001,Notebook Dell,Eletrônicos,3,3500.0,S015,Centro-Oeste,2025-01-05 11:45:00
+T283,P003,Cadeira Gamer,Móveis,3,1200.0,S019,Sudeste,2025-01-28 11:45:00
+T284,P003,Cadeira Gamer,Móveis,2,1200.0,S012,Nordeste,2025-01-18 11:48:00
+T285,P006,Mesa de Escritório,Móveis,5,800.0,S007,Centro-Oeste,2025-01-20 12:01:00
+T286,P010,Webcam Logitech,Eletrônicos,4,350.0,S043,Sul,2025-01-22 14:29:00
+T287,P009,Sofá 3 Lugares,Móveis,2,3000.0,S038,Centro-Oeste,2025-01-12 11:42:00
+T288,P010,Webcam Logitech,Eletrônicos,2,350.0,S004,Sudeste,2025-01-17 10:23:00
+T289,P002,Mouse Logitech,Eletrônicos,2,150.0,S024,Sul,2025-01-16 11:37:00
+T290,P001,Notebook Dell,Eletrônicos,1,3500.0,S038,Sul,2025-01-19 17:12:00
+T291,P004,Teclado Mecânico,Eletrônicos,4,450.0,S040,Centro-Oeste,2025-01-16 13:03:00
+T292,P009,Sofá 3 Lugares,Móveis,1,3000.0,S039,Norte,2025-01-02 15:41:00
+T293,P001,Notebook Dell,Eletrônicos,2,3500.0,S043,Centro-Oeste,2025-01-03 11:04:00
+T294,P003,Cadeira Gamer,Móveis,2,1200.0,S030,Norte,2025-01-03 16:28:00
+T295,P009,Sofá 3 Lugares,Móveis,4,3000.0,S041,Centro-Oeste,2025-01-22 10:23:00
+T296,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S046,Centro-Oeste,2025-01-07 12:36:00
+T297,P003,Cadeira Gamer,Móveis,1,1200.0,S021,Norte,2025-01-03 09:54:00
+T298,P001,Notebook Dell,Eletrônicos,1,3500.0,S020,Centro-Oeste,2025-01-23 08:16:00
+T299,P009,Sofá 3 Lugares,Móveis,5,3000.0,S036,Nordeste,2025-01-18 12:17:00
+T300,P008,Headset HyperX,Eletrônicos,1,600.0,S042,Centro-Oeste,2025-01-06 08:04:00
+T301,P002,Mouse Logitech,Eletrônicos,3,150.0,S016,Sul,2025-01-27 18:20:00
+T302,P007,Smartphone Xiaomi,Eletrônicos,1,2500.0,S019,Sul,2025-01-15 08:39:00
+T303,P002,Mouse Logitech,Eletrônicos,1,150.0,S002,Nordeste,2025-01-25 15:24:00
+T304,P004,Teclado Mecânico,Eletrônicos,3,450.0,S049,Nordeste,2025-01-05 18:29:00
+T305,P010,Webcam Logitech,Eletrônicos,3,350.0,S046,Centro-Oeste,2025-01-11 10:36:00
+T306,P004,Teclado Mecânico,Eletrônicos,1,450.0,S012,Nordeste,2025-01-16 16:11:00
+T307,P003,Cadeira Gamer,Móveis,4,1200.0,S028,Sul,2025-01-11 10:55:00
+T308,P001,Notebook Dell,Eletrônicos,4,3500.0,S018,Sudeste,2025-01-22 11:48:00
+T309,P003,Cadeira Gamer,Móveis,4,1200.0,S049,Sudeste,2025-01-26 15:59:00
+T310,P004,Teclado Mecânico,Eletrônicos,3,450.0,S011,Centro-Oeste,2025-01-17 08:03:00
+T311,P008,Headset HyperX,Eletrônicos,1,600.0,S039,Nordeste,2025-01-26 09:33:00
+T312,P008,Headset HyperX,Eletrônicos,5,600.0,S049,Sudeste,2025-01-31 10:14:00
+T313,P003,Cadeira Gamer,Móveis,3,1200.0,S043,Sul,2025-01-02 15:49:00
+T314,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S014,Centro-Oeste,2025-01-26 12:48:00
+T315,P010,Webcam Logitech,Eletrônicos,3,350.0,S016,Centro-Oeste,2025-01-02 09:10:00
+T316,P003,Cadeira Gamer,Móveis,3,1200.0,S023,Norte,2025-01-14 16:32:00
+T317,P006,Mesa de Escritório,Móveis,3,800.0,S016,Norte,2025-01-31 08:12:00
+T318,P005,Monitor Samsung,Eletrônicos,5,1200.0,S026,Sudeste,2025-01-25 14:41:00
+T319,P005,Monitor Samsung,Eletrônicos,4,1200.0,S013,Nordeste,2025-01-10 15:01:00
+T320,P002,Mouse Logitech,Eletrônicos,4,150.0,S032,Sul,2025-01-14 08:25:00
+T321,P005,Monitor Samsung,Eletrônicos,2,1200.0,S028,Nordeste,2025-01-20 10:05:00
+T322,P005,Monitor Samsung,Eletrônicos,1,1200.0,S026,Nordeste,2025-01-18 09:04:00
+T323,P010,Webcam Logitech,Eletrônicos,1,350.0,S049,Sudeste,2025-01-26 16:00:00
+T324,P004,Teclado Mecânico,Eletrônicos,3,450.0,S035,Nordeste,2025-01-07 16:29:00
+T325,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S023,Centro-Oeste,2025-01-02 17:10:00
+T326,P001,Notebook Dell,Eletrônicos,1,3500.0,S026,Centro-Oeste,2025-01-29 17:55:00
+T327,P010,Webcam Logitech,Eletrônicos,2,350.0,S003,Nordeste,2025-01-24 08:46:00
+T328,P005,Monitor Samsung,Eletrônicos,1,1200.0,S016,Norte,2025-01-10 12:37:00
+T329,P004,Teclado Mecânico,Eletrônicos,4,450.0,S035,Centro-Oeste,2025-01-20 13:54:00
+T330,P010,Webcam Logitech,Eletrônicos,1,350.0,S040,Nordeste,2025-01-11 16:29:00
+T331,P001,Notebook Dell,Eletrônicos,5,3500.0,S032,Norte,2025-01-31 10:20:00
+T332,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S001,Nordeste,2025-01-26 18:36:00
+T333,P007,Smartphone Xiaomi,Eletrônicos,1,2500.0,S047,Sudeste,2025-01-06 13:40:00
+T334,P004,Teclado Mecânico,Eletrônicos,2,450.0,S038,Nordeste,2025-01-17 16:50:00
+T335,P002,Mouse Logitech,Eletrônicos,2,150.0,S019,Sul,2025-01-24 17:03:00
+T336,P008,Headset HyperX,Eletrônicos,3,600.0,S027,Sudeste,2025-01-02 11:57:00
+T337,P004,Teclado Mecânico,Eletrônicos,2,450.0,S014,Norte,2025-01-02 12:16:00
+T338,P003,Cadeira Gamer,Móveis,1,1200.0,S049,Nordeste,2025-01-10 16:53:00
+T339,P004,Teclado Mecânico,Eletrônicos,5,450.0,S049,Norte,2025-01-19 08:43:00
+T340,P004,Teclado Mecânico,Eletrônicos,2,450.0,S041,Norte,2025-01-21 17:17:00
+T341,P009,Sofá 3 Lugares,Móveis,2,3000.0,S010,Sul,2025-01-02 14:36:00
+T342,P006,Mesa de Escritório,Móveis,3,800.0,S005,Nordeste,2025-01-26 09:37:00
+T343,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S033,Norte,2025-01-06 16:42:00
+T344,P001,Notebook Dell,Eletrônicos,2,3500.0,S005,Norte,2025-01-12 18:36:00
+T345,P006,Mesa de Escritório,Móveis,2,800.0,S038,Norte,2025-01-12 16:11:00
+T346,P001,Notebook Dell,Eletrônicos,4,3500.0,S028,Sul,2025-01-19 16:39:00
+T347,P006,Mesa de Escritório,Móveis,1,800.0,S050,Centro-Oeste,2025-01-06 09:04:00
+T348,P004,Teclado Mecânico,Eletrônicos,5,450.0,S009,Centro-Oeste,2025-01-17 10:55:00
+T349,P001,Notebook Dell,Eletrônicos,3,3500.0,S039,Sudeste,2025-01-30 15:08:00
+T350,P008,Headset HyperX,Eletrônicos,3,600.0,S042,Centro-Oeste,2025-01-26 08:14:00
+T351,P002,Mouse Logitech,Eletrônicos,1,150.0,S018,Nordeste,2025-01-24 14:01:00
+T352,P006,Mesa de Escritório,Móveis,5,800.0,S030,Norte,2025-01-27 14:49:00
+T353,P004,Teclado Mecânico,Eletrônicos,2,450.0,S012,Norte,2025-01-01 10:53:00
+T354,P005,Monitor Samsung,Eletrônicos,3,1200.0,S044,Sul,2025-01-02 12:11:00
+T355,P002,Mouse Logitech,Eletrônicos,5,150.0,S023,Centro-Oeste,2025-01-19 16:19:00
+T356,P003,Cadeira Gamer,Móveis,4,1200.0,S039,Nordeste,2025-01-11 18:17:00
+T357,P004,Teclado Mecânico,Eletrônicos,4,450.0,S044,Norte,2025-01-26 17:48:00
+T358,P005,Monitor Samsung,Eletrônicos,4,1200.0,S045,Sul,2025-01-16 17:47:00
+T359,P006,Mesa de Escritório,Móveis,3,800.0,S032,Norte,2025-01-21 09:34:00
+T360,P001,Notebook Dell,Eletrônicos,3,3500.0,S024,Sudeste,2025-01-31 11:35:00
+T361,P001,Notebook Dell,Eletrônicos,5,3500.0,S016,Sudeste,2025-01-24 18:57:00
+T362,P001,Notebook Dell,Eletrônicos,3,3500.0,S018,Sul,2025-01-18 08:31:00
+T363,P005,Monitor Samsung,Eletrônicos,1,1200.0,S033,Centro-Oeste,2025-01-11 09:05:00
+T364,P005,Monitor Samsung,Eletrônicos,5,1200.0,S044,Sudeste,2025-01-13 08:59:00
+T365,P009,Sofá 3 Lugares,Móveis,2,3000.0,S023,Norte,2025-01-14 16:29:00
+T366,P003,Cadeira Gamer,Móveis,4,1200.0,S018,Nordeste,2025-01-30 10:16:00
+T367,P004,Teclado Mecânico,Eletrônicos,1,450.0,S011,Nordeste,2025-01-13 14:04:00
+T368,P003,Cadeira Gamer,Móveis,2,1200.0,S018,Centro-Oeste,2025-01-31 16:05:00
+T369,P005,Monitor Samsung,Eletrônicos,5,1200.0,S031,Nordeste,2025-01-13 14:47:00
+T370,P009,Sofá 3 Lugares,Móveis,4,3000.0,S033,Sudeste,2025-01-02 14:53:00
+T371,P010,Webcam Logitech,Eletrônicos,4,350.0,S006,Norte,2025-01-08 10:09:00
+T372,P003,Cadeira Gamer,Móveis,1,1200.0,S035,Centro-Oeste,2025-01-18 15:49:00
+T373,P009,Sofá 3 Lugares,Móveis,2,3000.0,S028,Norte,2025-01-22 15:57:00
+T374,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S032,Nordeste,2025-01-12 09:11:00
+T375,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S039,Sudeste,2025-01-11 10:55:00
+T376,P008,Headset HyperX,Eletrônicos,4,600.0,S036,Centro-Oeste,2025-01-14 17:28:00
+T377,P009,Sofá 3 Lugares,Móveis,3,3000.0,S016,Nordeste,2025-01-28 11:39:00
+T378,P010,Webcam Logitech,Eletrônicos,5,350.0,S008,Norte,2025-01-19 08:29:00
+T379,P010,Webcam Logitech,Eletrônicos,2,350.0,S045,Sudeste,2025-01-26 09:57:00
+T380,P006,Mesa de Escritório,Móveis,1,800.0,S033,Nordeste,2025-01-27 08:04:00
+T381,P003,Cadeira Gamer,Móveis,2,1200.0,S031,Norte,2025-01-11 13:14:00
+T382,P004,Teclado Mecânico,Eletrônicos,3,450.0,S049,Nordeste,2025-01-19 10:27:00
+T383,P001,Notebook Dell,Eletrônicos,3,3500.0,S031,Sudeste,2025-01-15 08:15:00
+T384,P004,Teclado Mecânico,Eletrônicos,2,450.0,S006,Norte,2025-01-24 08:26:00
+T385,P008,Headset HyperX,Eletrônicos,5,600.0,S044,Nordeste,2025-01-01 10:14:00
+T386,P002,Mouse Logitech,Eletrônicos,2,150.0,S025,Sudeste,2025-01-04 13:44:00
+T387,P003,Cadeira Gamer,Móveis,5,1200.0,S003,Norte,2025-01-13 08:01:00
+T388,P002,Mouse Logitech,Eletrônicos,5,150.0,S018,Norte,2025-01-07 15:40:00
+T389,P004,Teclado Mecânico,Eletrônicos,5,450.0,S004,Sul,2025-01-29 10:47:00
+T390,P009,Sofá 3 Lugares,Móveis,5,3000.0,S031,Centro-Oeste,2025-01-31 08:55:00
+T391,P001,Notebook Dell,Eletrônicos,1,3500.0,S050,Nordeste,2025-01-31 09:42:00
+T392,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S025,Sudeste,2025-01-30 08:30:00
+T393,P008,Headset HyperX,Eletrônicos,2,600.0,S003,Norte,2025-01-06 18:05:00
+T394,P009,Sofá 3 Lugares,Móveis,1,3000.0,S043,Sul,2025-01-20 15:52:00
+T395,P008,Headset HyperX,Eletrônicos,1,600.0,S042,Sudeste,2025-01-25 13:45:00
+T396,P006,Mesa de Escritório,Móveis,5,800.0,S002,Sudeste,2025-01-05 12:05:00
+T397,P008,Headset HyperX,Eletrônicos,1,600.0,S027,Nordeste,2025-01-29 18:11:00
+T398,P004,Teclado Mecânico,Eletrônicos,2,450.0,S049,Sudeste,2025-01-18 16:30:00
+T399,P004,Teclado Mecânico,Eletrônicos,4,450.0,S006,Sul,2025-01-25 11:09:00
+T400,P001,Notebook Dell,Eletrônicos,5,3500.0,S044,Nordeste,2025-01-31 09:47:00
+T401,P003,Cadeira Gamer,Móveis,3,1200.0,S017,Sudeste,2025-01-04 14:08:00
+T402,P005,Monitor Samsung,Eletrônicos,1,1200.0,S010,Nordeste,2025-01-06 12:18:00
+T403,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S002,Sul,2025-01-30 12:48:00
+T404,P010,Webcam Logitech,Eletrônicos,5,350.0,S010,Sul,2025-01-22 13:33:00
+T405,P001,Notebook Dell,Eletrônicos,3,3500.0,S001,Centro-Oeste,2025-01-17 08:18:00
+T406,P002,Mouse Logitech,Eletrônicos,4,150.0,S037,Sudeste,2025-01-24 13:26:00
+T407,P006,Mesa de Escritório,Móveis,2,800.0,S017,Norte,2025-01-04 18:57:00
+T408,P004,Teclado Mecânico,Eletrônicos,1,450.0,S017,Sudeste,2025-01-15 08:28:00
+T409,P003,Cadeira Gamer,Móveis,4,1200.0,S019,Centro-Oeste,2025-01-13 18:02:00
+T410,P009,Sofá 3 Lugares,Móveis,5,3000.0,S042,Centro-Oeste,2025-01-06 13:52:00
+T411,P001,Notebook Dell,Eletrônicos,5,3500.0,S027,Sul,2025-01-11 08:21:00
+T412,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S036,Sudeste,2025-01-15 12:22:00
+T413,P005,Monitor Samsung,Eletrônicos,5,1200.0,S034,Sudeste,2025-01-16 14:12:00
+T414,P008,Headset HyperX,Eletrônicos,2,600.0,S001,Nordeste,2025-01-06 16:44:00
+T415,P006,Mesa de Escritório,Móveis,3,800.0,S031,Centro-Oeste,2025-01-19 13:22:00
+T416,P006,Mesa de Escritório,Móveis,1,800.0,S017,Sul,2025-01-21 14:15:00
+T417,P005,Monitor Samsung,Eletrônicos,4,1200.0,S037,Norte,2025-01-19 18:15:00
+T418,P009,Sofá 3 Lugares,Móveis,5,3000.0,S019,Norte,2025-01-28 08:36:00
+T419,P004,Teclado Mecânico,Eletrônicos,1,450.0,S014,Nordeste,2025-01-13 16:32:00
+T420,P006,Mesa de Escritório,Móveis,5,800.0,S004,Sudeste,2025-01-28 10:25:00
+T421,P003,Cadeira Gamer,Móveis,3,1200.0,S048,Sudeste,2025-01-03 16:39:00
+T422,P004,Teclado Mecânico,Eletrônicos,3,450.0,S019,Centro-Oeste,2025-01-14 11:55:00
+T423,P005,Monitor Samsung,Eletrônicos,4,1200.0,S016,Sul,2025-01-28 13:28:00
+T424,P006,Mesa de Escritório,Móveis,4,800.0,S021,Nordeste,2025-01-31 09:35:00
+T425,P009,Sofá 3 Lugares,Móveis,1,3000.0,S003,Centro-Oeste,2025-01-05 18:48:00
+T426,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S003,Nordeste,2025-01-19 18:37:00
+T427,P003,Cadeira Gamer,Móveis,5,1200.0,S050,Norte,2025-01-12 11:11:00
+T428,P003,Cadeira Gamer,Móveis,3,1200.0,S009,Centro-Oeste,2025-01-28 11:36:00
+T429,P009,Sofá 3 Lugares,Móveis,4,3000.0,S034,Centro-Oeste,2025-01-14 11:44:00
+T430,P005,Monitor Samsung,Eletrônicos,4,1200.0,S012,Nordeste,2025-01-05 12:56:00
+T431,P002,Mouse Logitech,Eletrônicos,1,150.0,S040,Norte,2025-01-20 08:01:00
+T432,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S013,Nordeste,2025-01-27 12:12:00
+T433,P004,Teclado Mecânico,Eletrônicos,1,450.0,S017,Norte,2025-01-17 08:12:00
+T434,P002,Mouse Logitech,Eletrônicos,5,150.0,S044,Sudeste,2025-01-02 12:40:00
+T435,P008,Headset HyperX,Eletrônicos,1,600.0,S026,Sul,2025-01-26 17:35:00
+T436,P010,Webcam Logitech,Eletrônicos,2,350.0,S023,Nordeste,2025-01-28 16:54:00
+T437,P010,Webcam Logitech,Eletrônicos,4,350.0,S025,Nordeste,2025-01-14 08:40:00
+T438,P001,Notebook Dell,Eletrônicos,4,3500.0,S024,Norte,2025-01-05 09:23:00
+T439,P006,Mesa de Escritório,Móveis,5,800.0,S045,Sudeste,2025-01-07 11:52:00
+T440,P010,Webcam Logitech,Eletrônicos,3,350.0,S005,Nordeste,2025-01-12 14:09:00
+T441,P010,Webcam Logitech,Eletrônicos,2,350.0,S035,Norte,2025-01-10 13:31:00
+T442,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S003,Nordeste,2025-01-07 15:23:00
+T443,P003,Cadeira Gamer,Móveis,1,1200.0,S044,Centro-Oeste,2025-01-09 12:35:00
+T444,P003,Cadeira Gamer,Móveis,5,1200.0,S029,Sul,2025-01-16 12:01:00
+T445,P005,Monitor Samsung,Eletrônicos,4,1200.0,S006,Nordeste,2025-01-16 12:02:00
+T446,P009,Sofá 3 Lugares,Móveis,4,3000.0,S045,Centro-Oeste,2025-01-07 11:47:00
+T447,P003,Cadeira Gamer,Móveis,3,1200.0,S044,Sudeste,2025-01-04 18:58:00
+T448,P002,Mouse Logitech,Eletrônicos,2,150.0,S015,Sudeste,2025-01-06 14:11:00
+T449,P010,Webcam Logitech,Eletrônicos,3,350.0,S006,Nordeste,2025-01-30 13:01:00
+T450,P005,Monitor Samsung,Eletrônicos,2,1200.0,S015,Sudeste,2025-01-09 08:05:00
+T451,P001,Notebook Dell,Eletrônicos,4,3500.0,S037,Norte,2025-01-04 17:12:00
+T452,P002,Mouse Logitech,Eletrônicos,3,150.0,S010,Norte,2025-01-31 14:18:00
+T453,P003,Cadeira Gamer,Móveis,5,1200.0,S050,Nordeste,2025-01-31 12:05:00
+T454,P002,Mouse Logitech,Eletrônicos,2,150.0,S028,Nordeste,2025-01-29 08:59:00
+T455,P009,Sofá 3 Lugares,Móveis,1,3000.0,S030,Centro-Oeste,2025-01-28 10:43:00
+T456,P010,Webcam Logitech,Eletrônicos,2,350.0,S027,Norte,2025-01-05 08:58:00
+T457,P010,Webcam Logitech,Eletrônicos,5,350.0,S049,Nordeste,2025-01-17 09:58:00
+T458,P003,Cadeira Gamer,Móveis,1,1200.0,S028,Nordeste,2025-01-04 16:44:00
+T459,P006,Mesa de Escritório,Móveis,3,800.0,S035,Centro-Oeste,2025-01-02 10:28:00
+T460,P002,Mouse Logitech,Eletrônicos,4,150.0,S031,Nordeste,2025-01-21 18:34:00
+T461,P004,Teclado Mecânico,Eletrônicos,3,450.0,S050,Sul,2025-01-29 17:58:00
+T462,P004,Teclado Mecânico,Eletrônicos,3,450.0,S045,Sul,2025-01-29 09:28:00
+T463,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S037,Centro-Oeste,2025-01-04 12:26:00
+T464,P009,Sofá 3 Lugares,Móveis,5,3000.0,S005,Sul,2025-01-25 14:26:00
+T465,P010,Webcam Logitech,Eletrônicos,4,350.0,S014,Nordeste,2025-01-06 18:44:00
+T466,P003,Cadeira Gamer,Móveis,5,1200.0,S014,Sudeste,2025-01-06 14:58:00
+T467,P004,Teclado Mecânico,Eletrônicos,5,450.0,S018,Sul,2025-01-22 16:00:00
+T468,P010,Webcam Logitech,Eletrônicos,3,350.0,S025,Norte,2025-01-19 18:49:00
+T469,P009,Sofá 3 Lugares,Móveis,1,3000.0,S023,Centro-Oeste,2025-01-05 13:16:00
+T470,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S049,Sudeste,2025-01-28 12:06:00
+T471,P003,Cadeira Gamer,Móveis,3,1200.0,S042,Sudeste,2025-01-28 16:09:00
+T472,P001,Notebook Dell,Eletrônicos,4,3500.0,S050,Nordeste,2025-01-21 13:52:00
+T473,P005,Monitor Samsung,Eletrônicos,1,1200.0,S027,Sudeste,2025-01-12 08:52:00
+T474,P002,Mouse Logitech,Eletrônicos,5,150.0,S018,Sul,2025-01-15 10:14:00
+T475,P001,Notebook Dell,Eletrônicos,5,3500.0,S010,Sudeste,2025-01-06 18:49:00
+T476,P001,Notebook Dell,Eletrônicos,2,3500.0,S044,Sudeste,2025-01-28 09:29:00
+T477,P008,Headset HyperX,Eletrônicos,1,600.0,S045,Sul,2025-01-18 08:28:00
+T478,P010,Webcam Logitech,Eletrônicos,1,350.0,S031,Norte,2025-01-25 16:57:00
+T479,P007,Smartphone Xiaomi,Eletrônicos,1,2500.0,S031,Centro-Oeste,2025-01-09 12:07:00
+T480,P007,Smartphone Xiaomi,Eletrônicos,4,2500.0,S042,Centro-Oeste,2025-01-08 10:51:00
+T481,P003,Cadeira Gamer,Móveis,3,1200.0,S023,Nordeste,2025-01-11 17:14:00
+T482,P006,Mesa de Escritório,Móveis,1,800.0,S027,Sul,2025-01-15 18:39:00
+T483,P010,Webcam Logitech,Eletrônicos,1,350.0,S041,Sudeste,2025-01-19 13:17:00
+T484,P008,Headset HyperX,Eletrônicos,3,600.0,S048,Sudeste,2025-01-16 12:33:00
+T485,P007,Smartphone Xiaomi,Eletrônicos,3,2500.0,S021,Centro-Oeste,2025-01-08 16:26:00
+T486,P007,Smartphone Xiaomi,Eletrônicos,2,2500.0,S018,Sul,2025-01-11 14:08:00
+T487,P005,Monitor Samsung,Eletrônicos,3,1200.0,S044,Sudeste,2025-01-22 15:00:00
+T488,P008,Headset HyperX,Eletrônicos,4,600.0,S037,Nordeste,2025-01-27 11:53:00
+T489,P007,Smartphone Xiaomi,Eletrônicos,5,2500.0,S011,Norte,2025-01-27 14:25:00
+T490,P002,Mouse Logitech,Eletrônicos,1,150.0,S050,Sudeste,2025-01-03 18:16:00
+T491,P008,Headset HyperX,Eletrônicos,4,600.0,S031,Nordeste,2025-01-28 13:12:00
+T492,P001,Notebook Dell,Eletrônicos,1,3500.0,S039,Norte,2025-01-26 12:09:00
+T493,P001,Notebook Dell,Eletrônicos,4,3500.0,S006,Centro-Oeste,2025-01-18 10:35:00
+T494,P010,Webcam Logitech,Eletrônicos,3,350.0,S023,Sudeste,2025-01-13 12:52:00
+T495,P008,Headset HyperX,Eletrônicos,5,600.0,S027,Centro-Oeste,2025-01-20 17:28:00
+T496,P001,Notebook Dell,Eletrônicos,1,3500.0,S004,Nordeste,2025-01-28 15:16:00
+T497,P006,Mesa de Escritório,Móveis,2,800.0,S040,Centro-Oeste,2025-01-01 12:18:00
+T498,P010,Webcam Logitech,Eletrônicos,1,350.0,S041,Centro-Oeste,2025-01-02 17:23:00
+T499,P010,Webcam Logitech,Eletrônicos,3,350.0,S043,Sul,2025-01-21 18:48:00
+T500,P008,Headset HyperX,Eletrônicos,2,600.0,S026,Nordeste,2025-01-12 16:13:00

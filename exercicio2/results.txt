@@ -1,0 +1,62 @@
+================================================================================
+EXERCÍCIO 2: ANÁLISE DE LOGS DE SERVIDOR WEB
+================================================================================
+
+📊 TOP 5 URLs MAIS ACESSADAS:
+--------------------------------------------------------------------------------
+1. /index.html                    :   5 acessos
+2. /about.html                    :   1 acessos
+3. /api/data                      :   1 acessos
+4. /contact.html                  :   1 acessos
+5. /api/users                     :   1 acessos
+
+📊 DISTRIBUIÇÃO DE CÓDIGOS HTTP:
+--------------------------------------------------------------------------------
+HTTP 200 (OK                  ) :   7 requisições
+HTTP 201 (Created             ) :   1 requisições
+HTTP 404 (Not Found           ) :   1 requisições
+HTTP 500 (Internal Server Error) :   1 requisições
+
+📊 TOP 5 IPs COM MAIS REQUISIÇÕES:
+--------------------------------------------------------------------------------
+1. 192.168.1.100        :   4 requisições
+2. 192.168.1.101        :   2 requisições
+3. 192.168.1.102        :   1 requisições
+4. 192.168.1.103        :   1 requisições
+5. 192.168.1.104        :   1 requisições
+
+📊 DISTRIBUIÇÃO DE ACESSOS POR HORA:
+--------------------------------------------------------------------------------
+08:00 | ███ (3)
+09:00 | ██ (2)
+10:00 | ██ (2)
+14:00 | ██ (2)
+15:00 | █ (1)
+
+💾 BANDWIDTH (TOTAL DE BYTES) POR URL:
+--------------------------------------------------------------------------------
+1. /index.html                    : 6,170 bytes
+2. /products.html                 : 3,456 bytes
+3. /about.html                    : 2,345 bytes
+4. /api/data                      : 567 bytes
+5. /contact.html                  : 0 bytes
+
+⚠️ TAXA DE ERROS (4xx/5xx) POR HORA:
+--------------------------------------------------------------------------------
+08:00 → 0.00% erros
+09:00 → 50.00% erros
+10:00 → 50.00% erros
+14:00 → 0.00% erros
+15:00 → 0.00% erros
+
+👤 SESSÕES DE USUÁRIOS (timeout 30min):
+--------------------------------------------------------------------------------
+192.168.1.100        : 3 sessões
+192.168.1.101        : 2 sessões
+192.168.1.102        : 1 sessões
+192.168.1.103        : 1 sessões
+192.168.1.104        : 1 sessões
+
+🌍 ACESSOS POR PAÍS:
+--------------------------------------------------------------------------------
+Desconhecido    :  10 acessos

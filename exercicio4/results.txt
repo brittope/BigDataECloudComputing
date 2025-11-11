@@ -1,0 +1,51 @@
+================================================================================
+EXERCÍCIO 4: AGREGAÇÃO DE VENDAS COM MAPREDUCE
+================================================================================
+
+Total de transações: 10
+Valor total: R$ 18,720.00
+
+💰 VENDAS POR PRODUTO:
+--------------------------------------------------------------------------------
+P001 -> Receita Total: R$ 14,000.00, Quantidade Total: 4, Número de Transações: 1
+P006 -> Receita Total: R$ 1,350.00, Quantidade Total: 3, Número de Transações: 1
+P004 -> Receita Total: R$ 1,200.00, Quantidade Total: 1, Número de Transações: 1
+P002 -> Receita Total: R$ 1,050.00, Quantidade Total: 7, Número de Transações: 1
+P005 -> Receita Total: R$ 800.00, Quantidade Total: 1, Número de Transações: 1
+
+📊 VENDAS POR CATEGORIA:
+--------------------------------------------------------------------------------
+Eletrônicos -> Receita Total: R$ 16,400.00, Quantidade Total: 14, Número de Transações: 1
+Móveis -> Receita Total: R$ 2,000.00, Quantidade Total: 2, Número de Transações: 1
+Livros -> Receita Total: R$ 320.00, Quantidade Total: 4, Número de Transações: 1
+
+🗺️ VENDAS POR REGIÃO:
+--------------------------------------------------------------------------------
+Sudeste -> Receita Total: R$ 10,740.00, Número de Transações: 1
+Nordeste -> Receita Total: R$ 4,300.00, Número de Transações: 1
+Sul -> Receita Total: R$ 2,850.00, Número de Transações: 1
+Centro-Oeste -> Receita Total: R$ 750.00, Número de Transações: 1
+Norte -> Receita Total: R$ 80.00, Número de Transações: 1
+
+🏆 TOP VENDEDORES:
+--------------------------------------------------------------------------------
+S001 -> Receita Total: R$ 14,750.00, Quantidade Total: 9, Vendas Totais: 4, Valor Médio por Venda: R$ 3,687.50
+S002 -> Receita Total: R$ 2,850.00, Quantidade Total: 6, Vendas Totais: 3, Valor Médio por Venda: R$ 950.00
+S004 -> Receita Total: R$ 800.00, Quantidade Total: 1, Vendas Totais: 1, Valor Médio por Venda: R$ 800.00
+S003 -> Receita Total: R$ 320.00, Quantidade Total: 4, Vendas Totais: 2, Valor Médio por Venda: R$ 160.00
+
+⏰ VENDAS POR HORA:
+--------------------------------------------------------------------------------
+16 -> Receita Total: R$ 7,000.00, Número de Transações: 1
+14 -> Receita Total: R$ 4,850.00, Número de Transações: 1
+10 -> Receita Total: R$ 4,250.00, Número de Transações: 1
+9 -> Receita Total: R$ 1,200.00, Número de Transações: 1
+13 -> Receita Total: R$ 800.00, Número de Transações: 1
+11 -> Receita Total: R$ 380.00, Número de Transações: 1
+15 -> Receita Total: R$ 240.00, Número de Transações: 1
+
+📅 VENDAS POR DIA DA SEMANA:
+--------------------------------------------------------------------------------
+Quinta -> Receita Total: R$ 9,750.00, Número de Transações: 1
+Quarta -> Receita Total: R$ 7,540.00, Número de Transações: 1
+Sexta -> Receita Total: R$ 1,430.00, Número de Transações: 1

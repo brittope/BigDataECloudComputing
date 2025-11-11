@@ -1,0 +1,34 @@
+
+😊 DISTRIBUIÇÃO GERAL DE SENTIMENTOS:
+--------------------------------------------------------------------------------
+Negativo        :  3 ( 30.0%) ██████
+Neutro          :  2 ( 20.0%) ████
+Positivo        :  5 ( 50.0%) ██████████
+
+📦 ANÁLISE POR PRODUTO:
+--------------------------------------------------------------------------------
+PROD001 → 3 reviews | Média: 4.7 | Positivos: 3 | Negativos: 0
+PROD002 → 3 reviews | Média: 2.7 | Positivos: 1 | Negativos: 2
+PROD003 → 2 reviews | Média: 3.0 | Positivos: 0 | Negativos: 0
+PROD004 → 2 reviews | Média: 3.0 | Positivos: 1 | Negativos: 1
+
+📝 TOP PALAVRAS POR SENTIMENTO:
+--------------------------------------------------------------------------------
+Positivo  : excelente(1), super(1), adorei(1), perfeito(1), bom(1)
+Negativo  : horrível(2), péssimo(1), decepcionante(1), pior(1)
+Neutro    : bom(1), ruim(1)
+
+🔍 ANÁLISE DE CONCORDÂNCIA (Rating vs Sentimento):
+--------------------------------------------------------------------------------
+Concordância: 100.0%
+
+🧩 ASPECTOS MENCIONADOS:
+--------------------------------------------------------------------------------
+Qualidade      : 2
+Preço          : 0
+Entrega        : 0
+Durabilidade   : 0
+
+⭐ RECOMENDAÇÕES DE PRODUTOS:
+--------------------------------------------------------------------------------
+PROD001, PROD004, PROD003

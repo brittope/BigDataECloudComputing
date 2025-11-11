@@ -1,0 +1,10 @@
+PROD001	5	Produto excelente! Qualidade maravilhosa, super recomendo!
+PROD001	5	Adorei! Melhor compra que já fiz. Perfeito!
+PROD001	4	Muito bom, atendeu minhas expectativas
+PROD002	1	Péssimo produto, qualidade horrível. Não recomendo!
+PROD002	2	Decepcionante. Muitos defeitos e problemas.
+PROD002	5	Apesar dos reviews ruins, achei ótimo!
+PROD003	3	Produto normal, nada de especial
+PROD003	3	Nem bom nem ruim, mediano
+PROD004	5	Incrível! Fantástico! Top demais!
+PROD004	1	Pior compra da minha vida. Horrível!

@@ -1,0 +1,5 @@
+Data Science is a multidisciplinary field that combines statistics, computer science, and domain expertise.
+It focuses on extracting meaningful insights and patterns from large and complex datasets.
+Machine Learning and Artificial Intelligence are core parts of Data Science, enabling systems to learn and make decisions automatically.
+Big Data technologies support this process by allowing the analysis of massive volumes of information.
+In the modern world, Data Science plays a crucial role in business, healthcare, finance, and many other industries.
